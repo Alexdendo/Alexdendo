@@ -1,5 +1,7 @@
-## Hi there my name is Alexander or Alex for short👋
+## Hi there my name is Alexander or Alex for short
 
+#### ♟️ I’m currently working on Pychess...
+#### 🌱 I’m currently learning Godot...
 <!--
 **Alexdendo/Alexdendo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
